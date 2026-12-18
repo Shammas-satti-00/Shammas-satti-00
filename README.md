@@ -1,6 +1,6 @@
 <!-- PROFILE BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,45:161b22,100:1f6feb&text=SHAMMAS%20UL%20ISLAM%20SATTI&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Unity%20Game%20Developer%20%7C%20Gameplay%20%26%20Simulation%20Systems&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Shammas ul Islam Satti — Unity Game Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,45:161b22,100:1f6feb&text=SHAMMAS%20UL%20ISLAM%20SATTI&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Unity%20Game%20Developer%20%7C%20Gameplay%20%26amp%3B%20Simulation%20Systems&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Shammas ul Islam Satti — Unity Game Developer" />
 </p>
 
 <p align="center">
